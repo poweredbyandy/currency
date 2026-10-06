@@ -1,7 +1,7 @@
 {
     "name": "Multicurrency",
     "icon": "/poweredbyandy_saas/static/description/icon.png",
-    "version": "18.0.1.0.2",
+    "version": "18.0.1.1.0",
     "category": "Extra Tools",
     "summary": "Multimoneda",
     "author": "Andyengit,Odoo Community Association (OCA)",
